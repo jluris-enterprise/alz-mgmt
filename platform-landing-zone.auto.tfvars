@@ -444,9 +444,9 @@ hub_and_spoke_vnet_virtual_networks = {
         # "azure_automation" = {
         #   zone_name = "privatelink.azure-automation.net"
         # }
-        "azure_postgres_sql_database" = {
-          zone_name = "privatelink.postgres.database.azure.com"
-        }
+        # "azure_postgres_sql_database" = {
+        #   zone_name = "privatelink.postgres.database.azure.com"
+        # }
         # "azure_app_service" = {
         #   zone_name = "privatelink.azurewebsites.net"
         # }
@@ -471,9 +471,9 @@ hub_and_spoke_vnet_virtual_networks = {
         # "azure_api_management" = {
         #   zone_name = "privatelink.azure-api.net"
         # }
-        "azure_acr_registry" = {
-          zone_name = "privatelink.azurecr.io"
-        }
+        # "azure_acr_registry" = {
+        #   zone_name = "privatelink.azurecr.io"
+        # }
         "custom_jlurisenterprise" = {
           zone_name = "jlurisenterprise.com"
           # Not a Private Link zone: without this the module sets resolutionPolicy on its VNet links, which Azure rejects
